@@ -38,6 +38,22 @@ and the provider label maps (optional; a label needs a matching Marketplace filt
 Required fields of a tap entry: `repo` (`owner/repo`) and `path` (folder holding the skill directories; `skills/` here).
 Optional: `bucket` (shared category label).
 
+## Validation of skill commit d667873c95c061ca474d4fdae503cd410bbf62d7 (2026-12-29)
+
+- `dash -n skills/wow-forever-expert/scripts/kb_search.sh`: ok; `refresh_live.py` parses.
+- `kb_search.sh "deadmines"`: returns the Moonbrook Defias mine entrance at Westfall 42.4, 70.4 and the Alliance route.
+- Both Hermes frontmatter parsers read the same metadata, including the `wow forever` and `classic` tags.
+- Installed from GitHub into a throwaway Hermes home with `hermes skills install noblebrown-69/hermes-wow-forever-skill/skills/wow-forever-expert`:
+  scan SAFE, ALLOWED; all 14 files identical to that commit; `source_revision` is that commit.
+  The installed search script returned the Deadmines entrance. The throwaway home was deleted afterwards.
+- `scan_skill(..., source="community")`: safe, 0 findings.
+- `GitHubSource.search()` restricted to this tap: "wow forever", "WOW FOREVER" and "classic" each returned
+  `wow-forever-expert` with community trust; an unrelated query returned nothing.
+- Direct installation from the raw SKILL.md URL was also SAFE, but that path installed 13 files and
+  omitted `scripts/kb_search.sh`. Use the repository identifier above.
+
+The previous sandbox review of `7286dbd` on a bot with no Jaina profile passed.
+
 ## Local dry run (throwaway clone of NousResearch/hermes-agent main a00791a9, 2026-12-28)
 
 - Both edits applied locally only; `python -c "import ast; ast.parse(...)"` on the edited module: ok.
@@ -78,4 +94,6 @@ The repo uses the flat `skills/<name>/SKILL.md` tap layout. The skill folder is 
 - `_list_skills_in_repo("noblebrown-69/hermes-wow-forever-skill", "skills/")` lists `wow-forever-expert` with community trust.
 - `scan_skill(..., source="community")`: safe, 0 findings.
 - `tests/tools/test_skills_hub.py`: 109 passed, 1 skipped.
-- Installed from the GitHub identifier into a clean Hermes home: scan SAFE, ALLOWED; listed as enabled; the bundled search script ran from the installed location.
+- Skill commit `d667873`: installed from the GitHub identifier into a clean Hermes home: scan SAFE, ALLOWED; all 14 files identical; the installed search script returned the Deadmines entrance. The throwaway home was deleted afterwards.
+- Skill commit `d667873`: `GitHubSource.search("wow forever")`, restricted to this tap, returned `wow-forever-expert` with community trust.
+- Earlier version: installed from the GitHub identifier into a clean Hermes home: scan SAFE, ALLOWED; listed as enabled; the bundled search script ran from the installed location.
