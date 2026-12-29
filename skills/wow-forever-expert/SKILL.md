@@ -1,7 +1,7 @@
 ---
 name: wow-forever-expert
 description: Answer WoW Forever (World of Warcraft Forever) questions (quests, NPCs, zones, routes, dungeons, classes, professions, patch notes) from a bundled, sourced knowledge base, searched first, with cited web lookups for anything missing.
-version: 1.0.0
+version: 1.0.1
 author: noblebrown-69
 license: MIT
 platforms: [linux, macos]
