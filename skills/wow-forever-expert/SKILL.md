@@ -1,13 +1,13 @@
 ---
 name: wow-forever-expert
-description: Answer World of Warcraft Forever questions (quests, NPCs, zones, routes, dungeons, classes, professions, patch notes) from a bundled, sourced knowledge base, searched first, with cited web lookups for anything missing.
+description: Answer WoW Forever (World of Warcraft Forever) questions (quests, NPCs, zones, routes, dungeons, classes, professions, patch notes) from a bundled, sourced knowledge base, searched first, with cited web lookups for anything missing.
 version: 1.0.0
 author: noblebrown-69
 license: MIT
 platforms: [linux, macos]
 metadata:
   hermes:
-    tags: [gaming, world-of-warcraft, wow-forever, classic, reference, knowledge-base]
+    tags: [gaming, world-of-warcraft, wow-forever, "wow forever", classic, reference, knowledge-base]
 ---
 
 # WoW Forever expert
@@ -37,8 +37,10 @@ Load this skill for any question about WoW Forever: where something is, who give
 
 Use this only after the search script found nothing useful, or for "latest" questions the bundled notes may not cover.
 
-1. Prefer official Blizzard pages: the news index https://worldofwarcraft.blizzard.com/en-us/news and the WoW: Forever hotfix posts linked from it.
-2. Then Wowhead's WoW Forever section, https://www.wowhead.com/forever (news at https://www.wowhead.com/forever/news). For NPCs, quests and items that Forever shares with Classic, Wowhead Classic pages such as https://www.wowhead.com/classic/npc=<id>/<name> and https://www.wowhead.com/classic/quest=<id>/<name> are useful; say when a fact comes from Classic data.
+Use Wowhead for game data and Blizzard for patch notes (see `references/sources.md`).
+
+1. For NPCs, quests, items, coordinates, dungeons and other game data, use Wowhead's WoW Forever section, https://www.wowhead.com/forever (news at https://www.wowhead.com/forever/news). For NPCs, quests and items that Forever shares with Classic, Wowhead Classic pages such as https://www.wowhead.com/classic/npc=<id>/<name> and https://www.wowhead.com/classic/quest=<id>/<name> are useful; say when a fact comes from Classic data. Warcraft Wiki (https://warcraft.wiki.gg) is another reference when Wowhead has no answer.
+2. For patch notes and hotfixes, use official Blizzard pages: the news index https://worldofwarcraft.blizzard.com/en-us/news and WoW Forever hotfix posts such as https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-18-2026. Check the news index for posts newer than the dated ones in `references/sources.md`.
 3. Community databases (https://foreverdb.net, https://classicwowforever.com) are secondary sources; label them as such.
 4. Use the web search or page extraction tools if they are available. If no web tool is available, say the fact is not in the knowledge base and give the URL the user can check.
 5. Cite the page URL for every fact taken from the web, and say when sources disagree.

@@ -38,6 +38,15 @@ Source: https://classicwowforever.com/guides/wow-forever-dungeons-by-level/ (upd
 | Stratholme | 58-60 |
 | Dire Maul | 58-60 |
 
+## The Deadmines entrance
+- The Deadmines entrance to the Defias mine: Westfall, inside a house at the south end of Moonbrook, **42.4, 70.4** (Westfall map). This is the mine entrance, not the instance portal, which is deep inside the mine. Source: https://classicwowforever.com/dungeons/deadmines/ (updated 27 Dec 2026; secondary community source). Wowhead Forever confirms the entrance is inside a building in Moonbrook but gives no coordinates: https://www.wowhead.com/forever/guide/the-deadmines-dungeon-overview-location-rewards
+- The Deadmines, Alliance route: from Ironforge (Tinker Town), take the Deeprun Tram to Stormwind City (Dwarven District). In Stormwind, use Dungar Longdrink, the Gryphon Master. Fly from Stormwind to Sentinel Hill in Westfall (Gryphon Master: Thor).
+- The Deadmines, Alliance route on foot: go from Stormwind City through Elwynn Forest into Westfall; Elwynn Forest lies to the northeast of Westfall. Source: https://warcraft.wiki.gg/wiki/Westfall
+- The Deadmines from Sentinel Hill: ride south/southwest to Moonbrook (Wowhead says south; Classic WoW Forever says southwest), then enter the house at 42.4, 70.4.
+- The Deadmines, through the Defias mine: follow the wooden walkways into the caves, take the right tunnel along the broken cart track, cross the big bridge and drop down on its right side to the instance portal. There are mobs along the way to the portal, so go as a group.
+- The Deadmines exit is one-way and is in the western part of the Dagger Hills near the ocean; you cannot enter through it. Sources: https://warcraft.wiki.gg/wiki/Deadmines_(Classic) (Classic), and Wowhead comments.
+- The Deadmines sources for the Alliance route: https://www.wowhead.com/forever/guide/the-deadmines-dungeon-overview-location-rewards ; https://www.wowhead.com/classic/npc=523/thor ; https://www.wowhead.com/classic/npc=352/dungar-longdrink ; https://warcraft.wiki.gg/wiki/Westfall ; Deeprun Tram as listed in `zones-and-travel.md`.
+
 ## Raids (level 60, live since Dec 9, 2026)
 - Barrow Deeps: 10 players, Mount Hyjal. No attunement.
 - Hyjal Summit: 20 players, Mount Hyjal. No attunement.
